@@ -1,0 +1,24 @@
+function login(){
+  let user = document.getElementById("user").value;
+  let pass = document.getElementById("pass").value;
+
+  if(user && pass){
+    go("home");
+  } else {
+    alert("Ingresa datos");
+  }
+}
+
+function go(screen){
+  document.querySelectorAll(".screen").forEach(s=>s.classList.remove("active"));
+  document.getElementById(screen).classList.add("active");
+}
+
+function logout(){
+  go("login");
+}
+
+// Service Worker
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}

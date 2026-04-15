@@ -1,0 +1,42 @@
+body{
+  margin:0;
+  font-family:sans-serif;
+  background:#0b0b0b;
+  color:white;
+}
+
+.screen{
+  display:none;
+  padding:30px;
+  text-align:center;
+}
+
+.active{
+  display:block;
+}
+
+input{
+  display:block;
+  width:80%;
+  margin:10px auto;
+  padding:15px;
+  border:none;
+  border-radius:10px;
+}
+
+button{
+  padding:15px 25px;
+  border:none;
+  border-radius:10px;
+  background:#00ffcc;
+  color:black;
+  font-weight:bold;
+}
+
+.card{
+  background:#1a1a1a;
+  margin:15px;
+  padding:20px;
+  border-radius:15px;
+  cursor:pointer;
+}
